@@ -1,0 +1,40 @@
+{
+  "strategy": "weighted",
+  "default_top_k": 10,
+  "candidate_pool": 2591,
+  "filter_seen_items": true,
+  "fallback_channel": "ncf",
+  "weighted": {
+    "als_weight": 0.35,
+    "ncf_weight": 0.5,
+    "cbf_weight": 0.15
+  },
+  "weighted_als_ncf": {
+    "als_weight": 0.4,
+    "ncf_weight": 0.6
+  },
+  "rrf": {
+    "rank_constant": 60,
+    "als_weight": 1.0,
+    "ncf_weight": 1.0,
+    "cbf_weight": 0.35
+  },
+  "cascade": {
+    "cascade_candidate_pool": 100
+  },
+  "stacking": {
+    "learning_rate": 0.05,
+    "num_leaves": 31,
+    "max_depth": 6,
+    "n_estimators": 100,
+    "min_child_samples": 20
+  },
+  "meta_model_file": "artifacts\\models\\hybrid_stacking_model.pkl",
+  "training": {
+    "n_users": 3000,
+    "n_samples": 65961,
+    "n_positives": 3141,
+    "best_strategy": "weighted",
+    "strategy_metrics": {}
+  }
+}

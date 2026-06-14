@@ -1,0 +1,534 @@
+{
+  "metadata": {
+    "model": "gpt-4o-mini",
+    "n_users": 10,
+    "candidate_pool": 20,
+    "final_top_k": 10,
+    "cutoff_timestamp": 1519603200,
+    "explanation_source": "local_template",
+    "n_openai": 0,
+    "n_local": 10
+  },
+  "users": {
+    "AYCAIHABPYWVJ": [
+      {
+        "item_id": "B00007E7JU",
+        "score": 1.0,
+        "explanation": "Top pick for you: highly rated Canon Camera & Photo product that matches your interaction history."
+      },
+      {
+        "item_id": "B00009R6TA",
+        "score": 0.95,
+        "explanation": "Recommended based on strong collaborative and content signals — a leading Canon item in Camera & Photo."
+      },
+      {
+        "item_id": "B00004XOM3",
+        "score": 0.9,
+        "explanation": "Users who interact with Canon products in Camera & Photo frequently choose this."
+      },
+      {
+        "item_id": "B000AZ57M6",
+        "score": 0.85,
+        "explanation": "Content and collaborative signals both indicate this Canon item fits your Camera & Photo interests."
+      },
+      {
+        "item_id": "B00006I53S",
+        "score": 0.8,
+        "explanation": "Users who interact with Canon products in Camera & Photo frequently choose this."
+      },
+      {
+        "item_id": "B000I1X3W8",
+        "score": 0.75,
+        "explanation": "A Canon option in Camera & Photo that broadens your recommendations with relevant variety."
+      },
+      {
+        "item_id": "B000065BP9",
+        "score": 0.7,
+        "explanation": "A Sennheiser option in Musical Instruments that broadens your recommendations with relevant variety."
+      },
+      {
+        "item_id": "B000I5LACO",
+        "score": 0.65,
+        "explanation": "A Belkin option in Home Audio & Theater that broadens your recommendations with relevant variety."
+      },
+      {
+        "item_id": "B00009R6WO",
+        "score": 0.6,
+        "explanation": "A Canon option in Camera & Photo that broadens your recommendations with relevant variety."
+      },
+      {
+        "item_id": "B000F0ELOG",
+        "score": 0.55,
+        "explanation": "Content-similarity recommendation: Verbatim products in Home Audio & Theater align with items you've viewed."
+      }
+    ],
+    "A3S1OWJEYYW8QY": [
+      {
+        "item_id": "B000JMJWV2",
+        "score": 1.0,
+        "explanation": "Top pick for you: highly rated Transcend All Electronics product that matches your interaction history."
+      },
+      {
+        "item_id": "B00007FGU7",
+        "score": 0.95,
+        "explanation": "Recommended based on strong collaborative and content signals — a leading C2G item in Home Audio & Theater."
+      },
+      {
+        "item_id": "B000BQ7GW8",
+        "score": 0.9,
+        "explanation": "Users who interact with SanDisk products in All Electronics frequently choose this."
+      },
+      {
+        "item_id": "B000IJY8DS",
+        "score": 0.85,
+        "explanation": "Content and collaborative signals both indicate this Link Depot item fits your Home Audio & Theater interests."
+      },
+      {
+        "item_id": "B000I23TTE",
+        "score": 0.8,
+        "explanation": "Users who interact with CE products in Home Audio & Theater frequently choose this."
+      },
+      {
+        "item_id": "B0009Y7AW8",
+        "score": 0.75,
+        "explanation": "Content-similarity recommendation: Case Logic products in Computers align with items you've viewed."
+      },
+      {
+        "item_id": "B00004Z5CP",
+        "score": 0.7,
+        "explanation": "A DTOL option in Home Audio & Theater that broadens your recommendations with relevant variety."
+      },
+      {
+        "item_id": "B000BTL0OA",
+        "score": 0.65,
+        "explanation": "Content-similarity recommendation: Linksys products in All Electronics align with items you've viewed."
+      },
+      {
+        "item_id": "B0000510ZO",
+        "score": 0.6,
+        "explanation": "A C2G option in Home Audio & Theater that broadens your recommendations with relevant variety."
+      },
+      {
+        "item_id": "B00004SABB",
+        "score": 0.55,
+        "explanation": "Content-similarity recommendation: Bushnell products in Sports & Outdoors align with items you've viewed."
+      }
+    ],
+    "A1DL0Q5JQYI0JT": [
+      {
+        "item_id": "B0000BZL0U",
+        "score": 1.0,
+        "explanation": "Recommended based on strong collaborative and content signals — a leading B + W item in Camera & Photo."
+      },
+      {
+        "item_id": "B0002Y5WXE",
+        "score": 0.95,
+        "explanation": "Top pick for you: highly rated Canon Camera & Photo product that matches your interaction history."
+      },
+      {
+        "item_id": "B0006BB9MG",
+        "score": 0.9,
+        "explanation": "Users who interact with VELCRO Brand products in Office Products frequently choose this."
+      },
+      {
+        "item_id": "B000NP3DJW",
+        "score": 0.85,
+        "explanation": "Content and collaborative signals both indicate this Canon item fits your Camera & Photo interests."
+      },
+      {
+        "item_id": "B00007GQLU",
+        "score": 0.8,
+        "explanation": "Content and collaborative signals both indicate this Canon item fits your Camera & Photo interests."
+      },
+      {
+        "item_id": "B000AZ57M6",
+        "score": 0.75,
+        "explanation": "Content-similarity recommendation: Canon products in Camera & Photo align with items you've viewed."
+      },
+      {
+        "item_id": "B0000BZL3G",
+        "score": 0.7,
+        "explanation": "A B + W option in Camera & Photo that broadens your recommendations with relevant variety."
+      },
+      {
+        "item_id": "B000NP46K2",
+        "score": 0.65,
+        "explanation": "A Canon option in Camera & Photo that broadens your recommendations with relevant variety."
+      },
+      {
+        "item_id": "B000I1X3W8",
+        "score": 0.6,
+        "explanation": "A Canon option in Camera & Photo that broadens your recommendations with relevant variety."
+      },
+      {
+        "item_id": "B00007E7JU",
+        "score": 0.55,
+        "explanation": "A Canon option in Camera & Photo that broadens your recommendations with relevant variety."
+      }
+    ],
+    "A3EF7PUYTF057Z": [
+      {
+        "item_id": "B0003QIXBY",
+        "score": 1.0,
+        "explanation": "Top pick for you: highly rated Verbatim Home Audio & Theater product that matches your interaction history."
+      },
+      {
+        "item_id": "B0001LR1KU",
+        "score": 0.95,
+        "explanation": "Recommended based on strong collaborative and content signals — a leading Verbatim item in Home Audio & Theater."
+      },
+      {
+        "item_id": "B0007M0VXM",
+        "score": 0.9,
+        "explanation": "Content and collaborative signals both indicate this Verbatim item fits your Home Audio & Theater interests."
+      },
+      {
+        "item_id": "B000F0ELOG",
+        "score": 0.85,
+        "explanation": "Content and collaborative signals both indicate this Verbatim item fits your Home Audio & Theater interests."
+      },
+      {
+        "item_id": "B000067S60",
+        "score": 0.8,
+        "explanation": "Content and collaborative signals both indicate this Verbatim item fits your Home Audio & Theater interests."
+      },
+      {
+        "item_id": "B00020T4UK",
+        "score": 0.75,
+        "explanation": "Content-similarity recommendation: Verbatim products in Home Audio & Theater align with items you've viewed."
+      },
+      {
+        "item_id": "B000MX48VM",
+        "score": 0.7,
+        "explanation": "Content-similarity recommendation: Kingston products in All Electronics align with items you've viewed."
+      },
+      {
+        "item_id": "B0007PGADE",
+        "score": 0.65,
+        "explanation": "Content-similarity recommendation: Memorex products in Home Audio & Theater align with items you've viewed."
+      },
+      {
+        "item_id": "B000FFQ1VM",
+        "score": 0.6,
+        "explanation": "Content-similarity recommendation: Verbatim products in Home Audio & Theater align with items you've viewed."
+      },
+      {
+        "item_id": "B000HPV3RW",
+        "score": 0.55,
+        "explanation": "A Belkin option in Home Audio & Theater that broadens your recommendations with relevant variety."
+      }
+    ],
+    "A2IZW6350GNHQI": [
+      {
+        "item_id": "B000EVSLRO",
+        "score": 1.0,
+        "explanation": "Top pick for you: highly rated Joby Camera & Photo product that matches your interaction history."
+      },
+      {
+        "item_id": "B000ENYXZ6",
+        "score": 0.95,
+        "explanation": "Top pick for you: highly rated StarTech All Electronics product that matches your interaction history."
+      },
+      {
+        "item_id": "B000LIFB7S",
+        "score": 0.9,
+        "explanation": "Content and collaborative signals both indicate this D-Link item fits your Computers interests."
+      },
+      {
+        "item_id": "B000067RC4",
+        "score": 0.85,
+        "explanation": "Users who interact with Belkin products in Home Audio & Theater frequently choose this."
+      },
+      {
+        "item_id": "B000FNFSPY",
+        "score": 0.8,
+        "explanation": "Users who interact with TP-LINK products in All Electronics frequently choose this."
+      },
+      {
+        "item_id": "B000ENUCR4",
+        "score": 0.75,
+        "explanation": "Content-similarity recommendation: StarTech products in All Electronics align with items you've viewed."
+      },
+      {
+        "item_id": "B00020S7XK",
+        "score": 0.7,
+        "explanation": "A Sony option in Home Audio & Theater that broadens your recommendations with relevant variety."
+      },
+      {
+        "item_id": "B000I23TTE",
+        "score": 0.65,
+        "explanation": "A CE option in Home Audio & Theater that broadens your recommendations with relevant variety."
+      },
+      {
+        "item_id": "B000I5LACO",
+        "score": 0.6,
+        "explanation": "A Belkin option in Home Audio & Theater that broadens your recommendations with relevant variety."
+      },
+      {
+        "item_id": "B0007MXZB2",
+        "score": 0.55,
+        "explanation": "A Terk option in Home Audio & Theater that broadens your recommendations with relevant variety."
+      }
+    ],
+    "A2IY383UW7991O": [
+      {
+        "item_id": "B0007XJSQC",
+        "score": 1.0,
+        "explanation": "Top pick for you: highly rated Sennheiser All Electronics product that matches your interaction history."
+      },
+      {
+        "item_id": "B0002H02ZY",
+        "score": 0.95,
+        "explanation": "Recommended based on strong collaborative and content signals — a leading Sony item in Musical Instruments."
+      },
+      {
+        "item_id": "B00008SCFL",
+        "score": 0.9,
+        "explanation": "Users who interact with NETGEAR products in All Electronics frequently choose this."
+      },
+      {
+        "item_id": "B000065BP9",
+        "score": 0.85,
+        "explanation": "Users who interact with Sennheiser products in Musical Instruments frequently choose this."
+      },
+      {
+        "item_id": "B000BTL0OA",
+        "score": 0.8,
+        "explanation": "Content and collaborative signals both indicate this Linksys item fits your All Electronics interests."
+      },
+      {
+        "item_id": "B0002JFN60",
+        "score": 0.75,
+        "explanation": "Content-similarity recommendation: C2G products in All Electronics align with items you've viewed."
+      },
+      {
+        "item_id": "B0000AI0N1",
+        "score": 0.7,
+        "explanation": "A Tripp Lite option in Home Audio & Theater that broadens your recommendations with relevant variety."
+      },
+      {
+        "item_id": "B000MX48VM",
+        "score": 0.65,
+        "explanation": "Content-similarity recommendation: Kingston products in All Electronics align with items you've viewed."
+      },
+      {
+        "item_id": "B0002JFOKK",
+        "score": 0.6,
+        "explanation": "A C2G option in All Electronics that broadens your recommendations with relevant variety."
+      },
+      {
+        "item_id": "B000FNFSPY",
+        "score": 0.55,
+        "explanation": "A TP-LINK option in All Electronics that broadens your recommendations with relevant variety."
+      }
+    ],
+    "A3LHJ0TK6WR1SQ": [
+      {
+        "item_id": "B00001P4ZH",
+        "score": 1.0,
+        "explanation": "Recommended based on strong collaborative and content signals — a leading Koss item in Home Audio & Theater."
+      },
+      {
+        "item_id": "B000FBK3QK",
+        "score": 0.95,
+        "explanation": "Recommended based on strong collaborative and content signals — a leading CyberPower item in Home Audio & Theater."
+      },
+      {
+        "item_id": "B00018MSNI",
+        "score": 0.9,
+        "explanation": "Users who interact with Sennheiser products in All Electronics frequently choose this."
+      },
+      {
+        "item_id": "B000I5LACO",
+        "score": 0.85,
+        "explanation": "Users who interact with Belkin products in Home Audio & Theater frequently choose this."
+      },
+      {
+        "item_id": "B00001WRSJ",
+        "score": 0.8,
+        "explanation": "Users who interact with Sony products in Home Audio & Theater frequently choose this."
+      },
+      {
+        "item_id": "B00004T8R2",
+        "score": 0.75,
+        "explanation": "Content-similarity recommendation: Panasonic products in Home Audio & Theater align with items you've viewed."
+      },
+      {
+        "item_id": "B0006NL5SM",
+        "score": 0.7,
+        "explanation": "Content-similarity recommendation: beyerdynamic products in All Electronics align with items you've viewed."
+      },
+      {
+        "item_id": "B0007M0VXM",
+        "score": 0.65,
+        "explanation": "Content-similarity recommendation: Verbatim products in Home Audio & Theater align with items you've viewed."
+      },
+      {
+        "item_id": "B0001FTVDQ",
+        "score": 0.6,
+        "explanation": "A Sennheiser option in Home Audio & Theater that broadens your recommendations with relevant variety."
+      },
+      {
+        "item_id": "B000BTL0OA",
+        "score": 0.55,
+        "explanation": "Content-similarity recommendation: Linksys products in All Electronics align with items you've viewed."
+      }
+    ],
+    "A1FREDKW1FETGA": [
+      {
+        "item_id": "B0002JFOKK",
+        "score": 1.0,
+        "explanation": "Top pick for you: highly rated C2G All Electronics product that matches your interaction history."
+      },
+      {
+        "item_id": "B00005ATMI",
+        "score": 0.95,
+        "explanation": "Recommended based on strong collaborative and content signals — a leading Case Logic item in Home Audio & Theater."
+      },
+      {
+        "item_id": "B00011KM3I",
+        "score": 0.9,
+        "explanation": "Content and collaborative signals both indicate this Case Logic item fits your Home Audio & Theater interests."
+      },
+      {
+        "item_id": "B00005ATMK",
+        "score": 0.85,
+        "explanation": "Content and collaborative signals both indicate this Case Logic item fits your Home Audio & Theater interests."
+      },
+      {
+        "item_id": "B00007E7JU",
+        "score": 0.8,
+        "explanation": "Users who interact with Canon products in Camera & Photo frequently choose this."
+      },
+      {
+        "item_id": "B00006JN3G",
+        "score": 0.75,
+        "explanation": "A Nikon option in Camera & Photo that broadens your recommendations with relevant variety."
+      },
+      {
+        "item_id": "B000FNFSPY",
+        "score": 0.7,
+        "explanation": "A TP-LINK option in All Electronics that broadens your recommendations with relevant variety."
+      },
+      {
+        "item_id": "B00062UW5A",
+        "score": 0.65,
+        "explanation": "A Snap-N-Store option in Home Audio & Theater that broadens your recommendations with relevant variety."
+      },
+      {
+        "item_id": "B00004T8R2",
+        "score": 0.6,
+        "explanation": "Content-similarity recommendation: Panasonic products in Home Audio & Theater align with items you've viewed."
+      },
+      {
+        "item_id": "B00007EDZG",
+        "score": 0.55,
+        "explanation": "A Nikon option in Camera & Photo that broadens your recommendations with relevant variety."
+      }
+    ],
+    "A1S2P2BIQVLDN3": [
+      {
+        "item_id": "B00009KLAE",
+        "score": 1.0,
+        "explanation": "Top pick for you: highly rated Tiffen Camera & Photo product that matches your interaction history."
+      },
+      {
+        "item_id": "B00004ZCC1",
+        "score": 0.95,
+        "explanation": "Top pick for you: highly rated Tiffen Camera & Photo product that matches your interaction history."
+      },
+      {
+        "item_id": "B0000BVYT3",
+        "score": 0.9,
+        "explanation": "Content and collaborative signals both indicate this NETGEAR item fits your All Electronics interests."
+      },
+      {
+        "item_id": "B0000BZL0U",
+        "score": 0.85,
+        "explanation": "Content and collaborative signals both indicate this B + W item fits your Camera & Photo interests."
+      },
+      {
+        "item_id": "B000BQ7GW8",
+        "score": 0.8,
+        "explanation": "Users who interact with SanDisk products in All Electronics frequently choose this."
+      },
+      {
+        "item_id": "B000EVSLRO",
+        "score": 0.75,
+        "explanation": "A Joby option in Camera & Photo that broadens your recommendations with relevant variety."
+      },
+      {
+        "item_id": "B00017LSPI",
+        "score": 0.7,
+        "explanation": "Content-similarity recommendation: Giotto's products in Camera & Photo align with items you've viewed."
+      },
+      {
+        "item_id": "B00007E7JU",
+        "score": 0.65,
+        "explanation": "A Canon option in Camera & Photo that broadens your recommendations with relevant variety."
+      },
+      {
+        "item_id": "B0002Y5WZM",
+        "score": 0.6,
+        "explanation": "A Canon option in Camera & Photo that broadens your recommendations with relevant variety."
+      },
+      {
+        "item_id": "B0007M0VXM",
+        "score": 0.55,
+        "explanation": "Content-similarity recommendation: Verbatim products in Home Audio & Theater align with items you've viewed."
+      }
+    ],
+    "AC82MIK4AJ3QE": [
+      {
+        "item_id": "B0001LR1KU",
+        "score": 1.0,
+        "explanation": "Recommended based on strong collaborative and content signals — a leading Verbatim item in Home Audio & Theater."
+      },
+      {
+        "item_id": "B000FFQ1VM",
+        "score": 0.95,
+        "explanation": "Recommended based on strong collaborative and content signals — a leading Verbatim item in Home Audio & Theater."
+      },
+      {
+        "item_id": "B000BQ7GW8",
+        "score": 0.9,
+        "explanation": "Users who interact with SanDisk products in All Electronics frequently choose this."
+      },
+      {
+        "item_id": "B0002H02ZY",
+        "score": 0.85,
+        "explanation": "Content and collaborative signals both indicate this Sony item fits your Musical Instruments interests."
+      },
+      {
+        "item_id": "B000068O1D",
+        "score": 0.8,
+        "explanation": "Content and collaborative signals both indicate this Hosa item fits your Musical Instruments interests."
+      },
+      {
+        "item_id": "B0007M0VXM",
+        "score": 0.75,
+        "explanation": "Content-similarity recommendation: Verbatim products in Home Audio & Theater align with items you've viewed."
+      },
+      {
+        "item_id": "B000068O1B",
+        "score": 0.7,
+        "explanation": "Content-similarity recommendation: Hosa products in Musical Instruments align with items you've viewed."
+      },
+      {
+        "item_id": "B00006B81E",
+        "score": 0.65,
+        "explanation": "A Tripp Lite option in Home Audio & Theater that broadens your recommendations with relevant variety."
+      },
+      {
+        "item_id": "B000068O3E",
+        "score": 0.6,
+        "explanation": "Content-similarity recommendation: Hosa products in Musical Instruments align with items you've viewed."
+      },
+      {
+        "item_id": "B000068O41",
+        "score": 0.55,
+        "explanation": "A Hosa option in Musical Instruments that broadens your recommendations with relevant variety."
+      }
+    ]
+  }
+}

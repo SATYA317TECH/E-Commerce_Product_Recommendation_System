@@ -1,0 +1,21 @@
+{
+  "deployment_root": "artifacts\\deployment",
+  "artifacts": {
+    "als_model.pkl": "artifacts\\deployment\\models\\als_model.pkl",
+    "ncf_weights.pt": "artifacts\\deployment\\models\\ncf_weights.pt",
+    "product_index.bin": "artifacts\\deployment\\models\\product_index.bin",
+    "hybrid_model.pkl": "artifacts\\deployment\\models\\hybrid_model.pkl",
+    "user_encoder.pkl": "artifacts\\deployment\\features\\user_encoder.pkl",
+    "item_encoder.pkl": "artifacts\\deployment\\features\\item_encoder.pkl",
+    "embedding_item_ids.pkl": "artifacts\\deployment\\features\\embedding_item_ids.pkl",
+    "faiss_id_map.pkl": "artifacts\\deployment\\features\\faiss_id_map.pkl",
+    "tfidf_vectorizer.pkl": "artifacts\\deployment\\features\\tfidf_vectorizer.pkl",
+    "product_embeddings.npy": "artifacts\\deployment\\features\\product_embeddings.npy",
+    "user_item_matrix.npz": "artifacts\\deployment\\features\\user_item_matrix.npz",
+    "hybrid_config.json": "artifacts\\deployment\\hybrid\\hybrid_config.json",
+    "metrics.json": "artifacts\\deployment\\metrics.json",
+    "comparison_table.csv": "artifacts\\deployment\\comparison_table.csv",
+    "explanations.json": "artifacts\\deployment\\explanations.json",
+    "ab_simulation_results.csv": "artifacts\\deployment\\ab_simulation_results.csv"
+  }
+}

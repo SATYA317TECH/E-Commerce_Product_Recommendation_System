@@ -1,0 +1,285 @@
+# Hybrid E-Commerce Product Recommendation System
+# All paths are relative to the project root unless noted as absolute.
+# Loaded exclusively via src/config/settings.py — do not read this file directly elsewhere.
+
+database:
+  server: "${DB_SERVER}"
+  name: "${DB_NAME}"
+  user: "${DB_USER}"
+  password: "${DB_PASSWORD}"
+  driver: "ODBC Driver 17 for SQL Server"
+  trust_server_certificate: true
+  pool_size: 5
+  max_overflow: 10
+  pool_pre_ping: true
+  # Absolute path for SSMS BULK INSERT on this machine (Windows)
+  bulk_insert_dir: "C:\\Users\\satya\\Projects\\Data Science Projects\\E-Commerce_Product_Recommendation_System\\data\\csv_temp\\"
+  tables:
+    items: "Items"
+    interactions: "Interactions"
+    recommendation_log: "RecommendationLog"
+    model_metrics: "ModelMetrics"
+  views:
+    user_item: "vw_user_item"
+    product_catalog: "vw_product_catalog"
+    user_interactions: "vw_user_interactions"
+  procedures:
+    get_user_history: "sp_get_user_history"
+    log_recommendation: "sp_log_recommendation"
+    log_model_metric: "sp_log_model_metric"
+
+paths:
+  project_root: "."
+  config:
+    main: "config/config.yaml"
+    logging: "config/logging.yaml"
+  data:
+    raw: "data/raw"
+    csv_temp: "data/csv_temp"
+    processed: "data/processed"
+    features: "data/features"
+    reviews_gz: "data/raw/Electronics_5.json.gz"
+    metadata_gz: "data/raw/meta_Electronics.json.gz"
+    interactions_csv: "data/csv_temp/interactions.csv"
+    items_csv: "data/csv_temp/items.csv"
+  sql:
+    root: "sql"
+    schema: "sql/schema.sql"
+    indexes: "sql/indexes.sql"
+    ingest_bulk: "sql/ingest_via_bulk.sql"
+    views:
+      user_item: "sql/views/vw_user_item.sql"
+      product_catalog: "sql/views/vw_product_catalog.sql"
+      user_interactions: "sql/views/vw_user_interactions.sql"
+    procedures:
+      get_user_history: "sql/procedures/sp_get_user_history.sql"
+      log_recommendation: "sql/procedures/sp_log_recommendation.sql"
+      log_model_metric: "sql/procedures/sp_log_model_metric.sql"
+    queries:
+      sample: "sql/queries/sample_queries.sql"
+      powerbi: "sql/queries/powerbi_queries.sql"
+      monitoring_recommendation_log: "sql/queries/monitoring_recommendation_log.sql"
+      monitoring_daily_ctr: "sql/queries/monitoring_daily_ctr.sql"
+      monitoring_weekly_ndcg: "sql/queries/monitoring_weekly_ndcg.sql"
+      monitoring_coverage: "sql/queries/monitoring_coverage.sql"
+      monitoring_interactions_window: "sql/queries/monitoring_interactions_window.sql"
+  artifacts:
+    root: "artifacts"
+    models: "artifacts/models"
+    faiss_index: "artifacts/faiss_index"
+    embeddings: "artifacts/embeddings"
+    figures: "artifacts/figures"
+    metrics: "artifacts/metrics"
+    tmp: "artifacts/tmp"
+    deployment: "artifacts/deployment"
+  logs: "logs"
+  mlruns: "mlruns"
+  src: "src"
+  scripts: "scripts"
+  ui: "ui"
+  tests: "tests"
+  docker: "docker"
+  docs: "docs"
+
+ingestion:
+  csv_delimiter: "|"
+  csv_encoding: "utf-8-sig"
+  csv_quoting: "QUOTE_MINIMAL"
+  # Electronics_5.json.gz is already 5-core filtered — do not re-apply in Python
+  apply_five_core: false
+  interactions_columns:
+    - user_id
+    - item_id
+    - rating
+    - helpful_vote
+    - verified_purchase
+    - event_timestamp
+  items_columns:
+    - item_id
+    - title
+    - brand
+    - main_category
+    - avg_rating
+    - rating_count
+    - price
+    - image_url
+    - features
+    - description
+  max_text_length: 1000
+  chunk_size: 50000
+  validation:
+    min_interactions: 1
+    min_items: 1
+    max_sparsity_ratio: 0.999999
+    require_image_url: true
+
+features:
+  implicit:
+    rating_weight: 1.0
+    helpful_vote_weight: 0.1
+    verified_purchase_weight: 0.2
+    min_implicit_score: 0.0
+    max_implicit_score: 10.0
+  tfidf:
+    max_features: 10000
+    ngram_range: [1, 2]
+    min_df: 2
+    max_df: 0.95
+    text_fields:
+      - title
+      - features
+      - description
+    output_file: "data/features/tfidf_matrix.npz"
+    vectorizer_file: "data/features/tfidf_vectorizer.pkl"
+  embeddings:
+    model_name: "all-MiniLM-L6-v2"
+    batch_size: 64
+    normalize: true
+    output_file: "data/features/product_embeddings.npy"
+    item_id_map_file: "data/features/embedding_item_ids.pkl"
+  behavior:
+    rfm_recency_days: 365
+    output_dir: "data/features"
+    user_behavior_file: "data/features/user_behavior.pkl"
+    category_affinity_file: "data/features/category_affinity.pkl"
+  user_item_matrix_file: "data/features/user_item_matrix.npz"
+
+collaborative:
+  als:
+    factors: 64
+    regularization: 0.01
+    iterations: 20
+    alpha: 40.0
+    use_gpu: false
+    random_state: 42
+    artifact_file: "artifacts/models/als_model.pkl"
+  ncf:
+    embedding_dim: 64
+    hidden_dims: [128, 64, 32]
+    learning_rate: 0.001
+    batch_size: 1024
+    epochs: 10
+    dropout: 0.2
+    negative_samples: 4
+    random_state: 42
+    artifact_file: "artifacts/models/ncf_model.pt"
+  train_test_split:
+    test_ratio: 0.2
+    min_user_interactions: 5
+
+content:
+  faiss:
+    index_type: "IVFFlat"
+    nlist: 100
+    nprobe: 10
+    metric: "inner_product"
+    train_sample_size: 10000
+    artifact_file: "artifacts/faiss_index/product_index.bin"
+    id_map_file: "artifacts/faiss_index/faiss_id_map.pkl"
+  similarity:
+    default_top_k: 10
+    min_score: 0.0
+
+hybrid:
+  # rrf and weighted_als_ncf typically beat ALS+content-only stacking on sampled data
+  default_strategy: "rrf"
+  default_top_k: 10
+  candidate_pool: 2595
+  min_candidates: 500
+  filter_seen_items: true
+  fallback_channel: "ncf"
+  strategies:
+    weighted_blend:
+      als_weight: 0.35
+      ncf_weight: 0.50
+      cbf_weight: 0.15
+    weighted_als_ncf:
+      als_weight: 0.40
+      ncf_weight: 0.60
+    rrf:
+      rank_constant: 60
+      als_weight: 1.0
+      ncf_weight: 1.0
+      cbf_weight: 0.35
+    cascade:
+      cf_candidates: 100
+      cascade_candidate_pool: 100
+      cbf_rerank: 10
+    stacking:
+      learning_rate: 0.05
+      num_leaves: 31
+      max_depth: 6
+      n_estimators: 100
+      min_child_samples: 20
+  artifact_file: "artifacts/models/hybrid_config.json"
+
+evaluation:
+  metrics:
+    - ndcg
+    - precision
+    - recall
+    - map
+  k_values: [5, 10, 20]
+  split:
+    method: "time_based"
+    test_days: 90
+    min_train_interactions: 3
+    min_test_interactions: 1
+  output:
+    metrics_json: "artifacts/metrics/metrics.json"
+    comparison_csv: "artifacts/metrics/comparison_table.csv"
+    drift_report: "artifacts/metrics/drift_report.json"
+  simulation:
+    n_users: 1000
+    control_ratio: 0.5
+    random_state: 42
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+  reload: false
+  workers: 1
+  title: "Hybrid Recommendation API"
+  version: "1.0.0"
+  cors_origins:
+    - "http://localhost:8501"
+    - "http://127.0.0.1:8501"
+  default_top_k: 10
+  max_top_k: 50
+  model_warmup: true
+  timeout_seconds: 30
+
+monitoring:
+  drift:
+    reference_dataset: "data/processed/training_interactions.parquet"
+    current_window_days: 7
+    drift_threshold: 0.25
+    report_path: "artifacts/metrics/drift_report.json"
+  performance:
+    lookback_days: 30
+    ndcg_lookback_weeks: 8
+    kpi_refresh_hours: 24
+  retrain:
+    enabled: true
+    drift_trigger_threshold: 0.30
+    min_days_between_retrains: 7
+    pipeline_script: "scripts/run_training_pipeline.py"
+  logging:
+    config_file: "config/logging.yaml"
+    app_log: "logs/app.log"
+    error_log: "logs/error.log"
+
+llm:
+  provider: "openai"
+  model: "gpt-4o-mini"
+  temperature: 0.3
+  max_tokens: 512
+  timeout_seconds: 30
+  max_retries: 3
+  rerank:
+    enabled: true
+    candidate_pool: 20
+    final_top_k: 10
+  explanation:
+    enabled: true
+    max_products: 5
